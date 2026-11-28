@@ -1,0 +1,285 @@
+:root {
+    --wl-bg: #f6f0fc;      /* fond lavande */
+    --wl-bg2: #efe4f8;     /* lavande un peu plus foncé */
+    --wl-purple: #8a4fb0;
+    --wl-dark: #4a2373;    /* violet foncé des boutons */
+    --wl-green: #4a9a3c;
+    --wl-text: #2a2233;
+    --wl-serif: 'Playfair Display', Georgia, serif;
+    --wl-sans: 'Inter', system-ui, sans-serif;
+}
+
+body {
+    font-family: var(--wl-sans);
+    background: var(--wl-bg);
+    color: var(--wl-text);
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--wl-serif);
+    color: var(--wl-dark);
+}
+
+/* ===== WELLORA NAVBAR ===== */
+
+.wellora-navbar {
+    background: #ffffff;
+    min-height: 78px;
+    padding: 12px 0;
+    box-shadow: 0 3px 18px rgba(100, 43, 131, 0.06);
+}
+
+.wellora-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #17633d !important;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.brand-icon {
+    font-size: 35px;
+}
+
+.wellora-brand small {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+.wellora-navbar .nav-link {
+    color: #17203c !important;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 13px !important;
+    transition: 0.3s;
+}
+
+.wellora-navbar .nav-link:hover {
+    color: #8d4db0 !important;
+}
+
+.wellora-navbar .nav-link.active {
+    background: #a66ac5;
+    color: white !important;
+    border-radius: 25px;
+}
+
+.wellora-auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-login,
+.btn-register {
+    display: inline-block;
+    padding: 10px 21px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: 0.3s;
+}
+
+.btn-login {
+    color: #642b83;
+    border: 1.5px solid #8d4db0;
+    background: white;
+}
+
+.btn-login:hover {
+    background: #f7effb;
+    color: #642b83;
+}
+
+.btn-register {
+    color: white;
+    background: #642b83;
+    border: 1px solid #642b83;
+}
+
+.btn-register:hover {
+    background: #7c399e;
+    color: white;
+}
+
+.register-dropdown .dropdown-menu {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(70, 35, 90, 0.13);
+    padding: 8px;
+}
+
+.register-dropdown .dropdown-item {
+    padding: 11px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.register-dropdown .dropdown-item:hover {
+    background: #f5edfa;
+    color: #642b83;
+}
+
+@media (max-width: 991px) {
+    .wellora-auth-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 15px;
+    }
+
+    .wellora-auth-buttons a,
+    .wellora-auth-buttons button {
+        text-align: center;
+        width: 100%;
+    }
+}
+.wrap { display: none; }
+.wellora-brand img {
+    height: 48px;
+    width: auto;
+}
+/* ===== HÉROS ===== */
+.wl-hero {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: end;
+    gap: 1rem;
+    padding: 2.5rem 6vw 0;
+    background: #f6f1fd;
+    overflow: hidden;
+}
+
+.wl-hero-text { padding-bottom: 3rem; }
+
+.wl-hero h1 {
+    font-size: clamp(3rem, 6vw, 4.6rem);
+    font-weight: 700;
+    color: var(--wl-purple);
+    margin: 0;
+}
+
+.wl-tag {
+    font-family: var(--wl-serif);
+    font-weight: 700;
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    line-height: 1.2;
+    color: var(--wl-dark);
+    margin: 0.2rem 0 1rem;
+}
+
+.wl-tag em { color: var(--wl-green); }
+
+.wl-lead { max-width: 34rem; font-size: 1.05rem; margin-bottom: 1.6rem; }
+
+.wl-cta { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+.wl-btn {
+    display: inline-block;
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    font-weight: 500;
+    text-decoration: none !important;
+    transition: 0.2s;
+}
+
+.wl-btn-dark { background: var(--wl-dark); color: #fff !important; }
+.wl-btn-dark:hover { background: var(--wl-purple); }
+
+.wl-btn-ghost {
+    background: #ffffffaa;
+    color: var(--wl-dark) !important;
+    border: 1px solid #ece3f5;
+}
+
+.wl-hero-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+@media (max-width: 860px) {
+    .wl-hero { grid-template-columns: 1fr; }
+    .wl-hero-text { padding-bottom: 0; }
+}
+/* Logo : retire le fond clair de l'image */
+.wellora-brand img { mix-blend-mode: multiply; }
+
+/* Menu vraiment centré (sur grand écran) */
+.wellora-navbar .container-fluid { position: relative; }
+
+@media (min-width: 992px) {
+    .wellora-navbar .navbar-nav {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+/* ===== NAVBAR AVANCÉE ===== */
+.wellora-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: padding 0.3s, box-shadow 0.3s;
+}
+.wellora-navbar.is-scrolled {
+    padding: 4px 0;
+    box-shadow: 0 6px 24px rgba(74, 35, 115, 0.14);
+}
+
+/* Pastille qui glisse (grand écran seulement) */
+.nav-pill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: var(--wl-purple);
+    border-radius: 999px;
+    opacity: 0;
+    z-index: 0;
+    pointer-events: none;
+    transition: transform 0.35s cubic-bezier(.4, 0, .2, 1),
+                width 0.35s, height 0.35s, opacity 0.2s;
+}
+@media (min-width: 992px) {
+    .wellora-navbar .nav-link { position: relative; z-index: 1; }
+    .wellora-navbar .nav-link.active { background: transparent; color: #17203c !important; }
+    .wellora-navbar .nav-link.is-under { color: #fff !important; }
+}
+
+/* Boutons : relief au survol + onde au clic */
+.btn-login, .btn-register, .wl-btn {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.btn-login:hover, .btn-register:hover, .wl-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(74, 35, 115, 0.25);
+}
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    transform: scale(0);
+    animation: wl-ripple 0.6s ease-out;
+    pointer-events: none;
+}
+@keyframes wl-ripple {
+    to { transform: scale(2.5); opacity: 0; }
+}
+.wellora-auth-buttons {
+    margin-left: auto;   /* pousse les boutons à l'extrême droite */
+}
+
+/* Sécurité : petits écrans d'ordinateur, le menu ne doit pas toucher les boutons */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .wellora-navbar .nav-link {
+        padding: 12px 9px !important;
+        font-size: 13px;
+    }
+}

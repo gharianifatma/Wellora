@@ -1,0 +1,1 @@
+<header class="header"><nav class="nav"><a class="logo" href="index.php?page=home">Wellora</a><ul class="nav-links"><li><a href="index.php?page=patient">Dashboard</a></li><li><a href="index.php?page=home">Accueil</a></li><li><a href="index.php?page=account">Mon compte</a></li><li><a href="index.php?page=logout" id="logoutBtn">Logout</a></li></ul></nav></header>
